@@ -1,13 +1,13 @@
 {% set name = "particle-tracking-manager" %}
-{% set version = "3.2.0" %}
+{% set version = "3.3.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/particle_tracking_manager-{{ version }}.tar.gz
-  sha256: 855d92f81c8fe8a4f0756c2c312a8fcd9bf0984b6a1ec07605c5feeb0524be66
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/particle_tracking_manager-{{ version }}.tar.gz
+  sha256: c27241cac5697a853be99c67e04f0fdb87bc41b2fe2bc39bd6c086fab98032ce
 
 build:
   entry_points:
